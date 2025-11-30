@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vintage Vinilo - Tienda</title>
+
+
+<!--Iconos------------------------------------------------------------------------------------>
+    <link rel="stylesheet" 
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+        crossorigin="anonymous" 
+        referrerpolicy="no-referrer" />
+
+<!--Fuente Roboto----------------------------------------------------------------------------->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" 
+    rel="stylesheet">
+
+<!--Fuente Spicy Rice----------------------------------------------------------------------------->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Spicy+Rice&display=swap" rel="stylesheet">
+
+<!--Hoja de Estilos CSS---------------------------------------------------------------------------------------------->
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+
+<!--Logo de la pagina---------------------------------------------------------------------->
+    <header>
+        <img id="img-logo" src="./multimedia/imagenes/Logo V3.png" alt="Logo_vintage_vinilo" width="180">
+    </header>
+
+<!--Barra de Navegacion---------------------------------------------------------------------->
+        <nav id="barra--navegacion" class="spicy-rice-regular"> <!--una etiqueta puede tener un id y un class para css-->
+            <ul>
+                <li>
+                    <a href="./index.html">Inicio</a>
+                </li>
+
+                <li>
+                    <a href="#container-descuentos-promociones">Promociones</a>
+                </li>
+
+                <li>
+                    <a href="#productos">Productos</a>
+                </li>
+                <li>
+                    <a href="#seccion--contacto--formulario">Contacto</a>
+                </li>
+
+                <li> <a href="#"><i id="icono-carrito-de-compras" class="fa-solid fa-cart-shopping"></i></a> </li>
+
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+
+
+    <!------Banner prueba 2---------------------------------------------->
+
+        <section id="container-banner-prueba2">
+            <div class = "texto-banner-prueba2">
+               
+                 <h5 class="texto-primera-compra">CON TU PRIMERA COMPRA</h5> 
+                <h2 class="spicy-rice-regular">25% OFF en la Tienda Online</h2> 
+                  <br>
+                <h4 class="roboto-normal">
+                    Realizando tu primera compra obtenes un descuento 
+                    <br>
+                    para gastarlo en cualquiera de nuestros productos
+                    <br>
+                    <br>
+                    <button class="estilo--boton" type="submit">CLICK ACA PARA OBTENERLO</button>
+                </h4>
+            </div>
+
+            <div class="imagen-banner-prueba2"> 
+                <img id="imagen-banner-tienda-vinilo" src="./multimedia/imagenes/vinilos.jpg" alt="album-vinilo"> 
+            </div>
+            
+        </section>
+
+
+<!--Seccion botones formas de pago y promociones------------------------------------->
+    <section id="container-descuentos-promociones">
+<!--    <h3 class="spicy-rice-regular">Nuestros beneficios</h3> -->
+
+    <div class="grid-cards">
+
+        <article class="card">
+             <img src="./multimedia/imagenes/dollar-sign_2769269.png" alt="imagen-signo-peso">
+            <h3 class="roboto-normal">PAGO EN EFECTIVO</h3>
+            <h5 class="roboto-normal">10% de descuento SOLO pagos contado en el local o envíos en CABA</h5>
+        </article>
+
+        <article class="card">
+            <img src="./multimedia/imagenes/truck_9452585.png" alt="imagen-camion-envio">
+            <h3 class="roboto-normal">ENVIO A TODO EL PAIS</h3>
+            <h5 class="roboto-normal">Recibi los productos en la puerta de tu casa</h5>
+        </article>
+
+        <article class="card">
+            <img src="./multimedia/imagenes/payment-method_6084844.png" alt="imagen-modo-pago">
+            <h3 class="roboto-normal">MEDIOS DE PAGO</h3>
+            <h5 class="roboto-normal">
+                • Transferencia 
+                <br> • Tarjetas de Crédito y Débito</h5>
+        </article>
+
+        <article class="card">
+            <img src="./multimedia/imagenes/secured-payment_10967240.png" alt="imagen-pago-seguro">
+            <h3 class="roboto-normal">PAGO SEGURO</h3>
+            <h5 class="roboto-normal">Comprá tranquilo y con seguridad desde nuestra web</h5>
+        </article>
+
+    </div>
+</section>
+
+
+<!--Seccion Video-------------------------------------------------------------------->
+        <section id="video">
+            <video controls poster="./multimedia/videos/imagen-video-promocional.png" width="600">
+                <source src="./multimedia/videos/Vintage-Vinilo-Presentacion.mp4" type="video/mp4">
+                <track src="./multimedia/videos/spanish-vintage-vinilo.vtt" kind="subtitles" srclang="es"
+                    label="Español" default>
+                <track src="./multimedia/videos/english-vintage-vinilo.vtt" kind="subtitles" srclang="en"
+                    label="English">
+            </video>
+        </section>
+
+<!--Seccion Productos----------------------------------------------------------------->
+        <section id="productos">
+            <h3 class="productos-titulo">Productos</h3>
+
+        <div class="contenedor--productos">
+
+        <article class="card-producto">
+            <img src="./multimedia/imagenes/img-vinilos/GULP-VINILO.png" alt="Gulp-Patricio Rey y sus Redonditos de Ricota" >
+            <p>Gulp (Remasterizado)</p>
+            <p>Patricio Rey y sus Redonditos de Ricota</p>
+            <h3>$65.000</h3>
+            <button>Agregar al carrito</button>
+        </article>
+
+        <article class="card-producto">
+            <img src="./multimedia/imagenes/img-vinilos/nino-bravo-la-casa-azul-en-libertad-10-vinilo.png" alt="La casa azul en libertad - Nino Bravo">
+            <p>En Libertad (Edición 10° Aniversario)</p>
+            <p>Nino Bravo y La Casa Azul</p>
+            <h3>$65.000</h3>
+            <button>Agregar al carrito</button>
+        </article>
+
+        <article class="card-producto">
+            <img src="./multimedia/imagenes/img-vinilos/Olivia-Rodrigo-Sour-Edicion-Limitada.png" alt="Sou - Olivia Rodrigo" >
+            <p>Guts (Edición Spilled)</p>
+            <p>Olivia Rodrigo</p>
+            <h3>$65.000</h3>
+            <button>Agregar al carrito</button>
+        </article>
+
+        <article class="card-producto">
+            <img src="./multimedia/imagenes/img-vinilos/seru-giran-argentino.png" alt="Rock argentino - Seru Giran">
+            <p>Rock Argentino</p>
+            <p>Serú Girán</p>
+            <h3>$39.990</h3>
+            <button>Agregar al carrito</button>
+        </article>
+
+        <article class="card-producto">
+            <img src="./multimedia/imagenes/img-vinilos/the-talking-heads-vinilo.png" alt="Stop Making Sense - The Talking Heads"> 
+            <p>Stop Making Sense</p>
+            <p>The Talking Heads</p>
+            <h3>$65.000</h3>
+            <button>Agregar al carrito</button>
+        </article>
+
+        <article class="card-producto">
+            <img src="./multimedia/imagenes/img-vinilos/Appettite_for_destruction_limited_edition_lp_red2.png" alt="Apettite for Destruction - Guns N' Roses"> 
+            <p>Apettite for Destruction (Red Limited Edition)</p>
+            <p>Guns N' Roses</p>
+            <h3>$65.000</h3>
+            <button>Agregar al carrito</button>
+        </article>
+
+    </div>
+        </section>
+
+<!--Seccion Contacto y Mapa ------------------------------------------------------------------->
+        <section id="seccion--contacto--formulario">
+
+<!-- Formulario ------------------------------------------------------------------->
+            <div class="container--formulario--mapa">
+                <div class="container--formulario">
+                    <form action="https://formspree.io/f/mldpzaye" method="POST"> <!--poner aca un link de formspree-->
+                        
+                        <h3 class="spicy-rice-regular">Formulario de Contacto</h3>
+                        <br>
+                        <div class="grupo--input">   
+
+
+                                <label>Motivo de mensaje <!--sector para elegir una opcion-->
+                                <select id="motivo" name="motivo">
+                                    <option value="">--Seleccionar--</option>
+                                    <option value="devolucion">Devolución</option>
+                                    <option value="pedido-no-recibido">No recibí mi pedido</option>
+                                    <option value="atencion-al-cliente">Atención al cliente</option>
+                                    <option value="otro">Otros</option>
+                                </select>
+                                </label>
+
+                                <label>Nombre:
+                                    <input type="text" name="nombre" required placeholder="Nombre y Apellido">
+                                </label>
+                                <label>Email:
+                                    <input type="email" name="email" required placeholder="ejemplo@email.com">
+                                 </label>
+                                <label>Telefono: 
+                                    <input type="tel" name="telefono" required placeholder="Teléfono">
+                                    </label>
+
+
+ <!-- area de texto de comentarios-->
+                                <label>Comentarios adicionales</label>
+                                    <textarea id="mensaje" name="mensaje" rows="4" cols="30" required placeholder="Mensaje"></textarea>
+                                <br>            
+                                <button  class="estilo--boton" type="submit">Enviar</button>
+                    
+                        </div>
+                    </form>
+                </div>
+    <!--Mapa--------------------------------------------------------------------------------------------------------------------------->
+                <div class="container--mapa">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3274.266581519362!2d-56.19856490000001!3d-34.8495284!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a02b9439ffc68f%3A0xbfd4848c1c919e85!2sVintage%20Vinilos%20Uy!5e0!3m2!1ses!2sar!4v1761545372383!5m2!1ses!2sar" 
+                        width="400" height="500" style="border:0;" allowfullscreen="" 
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                </div> 
+            </div>   
+        </section>
+
+
+
+
+<!--Seccion cards de resenias------------------------------------->
+    <section id="resenias">
+<!--    <h3 class="spicy-rice-regular">Nuestros beneficios</h3> -->
+
+    <div class="contenedor-grid-resenias">
+
+        <article class="cards-resenia">
+
+            <img src="./multimedia/imagenes/img-profile/hombre-1.jpg" alt="foto-persona-1" >
+
+            <div class="valoracion-texto-card-container">
+                <h3 class="roboto-normal">Ricardo</h3>
+                <p class="roboto-normal">02/04/2025</p>
+                <p>
+                    <i class="fa-sharp fa-solid fa-star"></i>
+                    <i class="fa-sharp fa-regular fa-star"></i>
+                    <i class="fa-sharp fa-regular fa-star"></i>
+                    <i class="fa-sharp fa-regular fa-star"></i>
+                    <i class="fa-sharp fa-regular fa-star"></i>
+                </p>
+                <p class="roboto-normal">Se hacen llamar vintage y venden vinilos de Taylor Swift y Olivia Rodrigo</p>
+            </div>
+        </article>
+
+    <article class="cards-resenia">
+            <img src="./multimedia/imagenes/img-profile/mujer-1.jpg" alt="foto-persona-1" >
+            <div class="valoracion-texto-card-container">
+                <h3 class="roboto-normal">Martina Ruiz Diaz</h3>
+                <p class="roboto-normal">23/07/2025</p>
+                <p>
+                    <i class="fa-sharp fa-solid fa-star"></i>
+                    <i class="fa-sharp fa-solid fa-star"></i>
+                    <i class="fa-sharp fa-solid fa-star"></i>
+                    <i class="fa-sharp fa-solid fa-star"></i>
+                    <i class="fa-sharp fa-regular fa-star"></i>
+                </p>
+                <p class="roboto-normal">Productos muy variados pero le puse 1 estrella menos porque no pude hacer cambio...</p>
+            </div>
+    </article>
+
+    <article class="cards-resenia">
+            <img src="./multimedia/imagenes/img-profile/senior1.jpg" alt="foto-persona-1">
+            <div class="valoracion-texto-card-container">
+                <h3 class="roboto-normal">Ricardo</h3>
+                <p class="roboto-normal">09/11/2025</p>
+                <p>
+                    <i class="fa-sharp fa-solid fa-star"></i>
+                    <i class="fa-sharp fa-solid fa-star"></i>
+                    <i class="fa-sharp fa-solid fa-star"></i>
+                    <i class="fa-sharp fa-solid fa-star"></i>
+                    <i class="fa-sharp fa-solid fa-star"></i>
+                </p>
+                <p class="roboto-normal">El sonido y la calidad de los porductos no tienen palabras. Recomendadisimo.</p>
+            </div>
+    </article>
+        
+
+    </div>
+</section>
+  
+
+    </main>
+
+    <footer >
+        <p class="roboto-normal">
+            Vintage Vinilo Studio © Todos los derechos reservados
+            <br>
+            4325-2511
+            <br>
+            Domingo Arenas - Las Flores
+            <br>
+            CABA - Argentina
+        </p>
+      
+    </footer>
+
+</body>
+
+</html>
+
+
+
+<!--
+        Seccion Imagen Novedades-----------------------------------------------------------------
+        <section class="container-fondo-novedades">
+    <!-Container de la imagen del album de vinilo------------------------------------
+            <div class="container-imagen-album-vinilo">
+                <img id="vinilo-fondo" src="./multimedia/imagenes/vinilo-cover-sin-fondo.png" alt="album-vinilo">
+            </div>
+    <!-Container del texto de nuevos ingresos y novedades-----------------------------------
+            <div class="container-nuevos-ingresos">
+                <h2 class="spicy-rice-regular">Nuevos ingresos !!!</h2>
+                <h4 class="roboto-normal">
+                    Enterate de los nuevos ingresos y todas las novedades haciendo click acá  
+                </h4>
+                <br>
+                <button class="estilo--boton" type="submit">Ver mas</button>
+
+            </div>
+        </section>
+-->
+
+    <!------Banner prueba 1---------------------------------------------->
+  <!--      <section id="banner-prueba">
+
+            <div class="container-banner-prueba">
+                <h2 class="spicy-rice-regular">Nuevos ingresos !!!</h2>
+                <h4 class="roboto-normal">
+                    Obtene un bono de descuento por tu primera compra para gastarlo en cualquiera de nuestros 
+                    productos
+                    <br>
+                    <br>
+                    <button class="estilo--boton" type="submit">Click aca para obtenerlo</button>
+                </h4>
+            </div>
+        </section>
+    -->
+    
+
