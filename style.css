@@ -241,51 +241,101 @@ video {
 
 /*Container del Mapa y Formulario------------------------------------------------------*/
 
+/* Contenedor del formulario y mapa */
 .container--formulario--mapa {
-     background-color: #F2ECE4;
-     display: flex;
-     justify-content: center;
-     align-items: center;
-     flex-wrap: wrap;
-     padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    background-color: #F2E9D8; /* beige */
+    border-radius: 20px;
+    box-sizing: border-box;
 }
 
-/*Container del formulario----------------------------------------------------*/
+/* Contenedor del formulario */
 .container--formulario {
-     font-family: "Roboto", sans-serif;
-     font-weight: 400;
-     font-style: normal;
-     margin: 0 15px;
-     
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0;
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
 }
 
+/* Formulario */
 form {
-     padding: 25px 50px;
-     box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
-     border-radius: 20px;
-     text-align: center;
-     width: 340px;
-     background-color: white;
+    width: 100%;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    border-radius: 20px;
+    text-align: center;
+    background-color: white;
+    box-sizing: border-box;
 }
 
+/* Inputs, textarea y select */
+input, textarea, select {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 25px;
+    margin-bottom: 10px;
+    background-color: white;
+    border: 2px solid #f0faf1;
+    color: #363028;
+    outline: none;
+    box-sizing: border-box;
+}
+
+/* Grupo de inputs */
 .grupo--input {
-     display: flex;
-     flex-direction: column;
-     text-align: left;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
 }
 
-
+/* Contenedor del mapa */
 .container--mapa {
-     width: 100%;
-     max-width: 500px;
+    width: 100%;
+    max-width: 400px; /* mismo ancho que el form */
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
 }
 
 .container--mapa iframe {
-     width: 100%;
-     max-width: 450px;
-     border-radius: 20px;
+    width: 100%;
+    aspect-ratio: 4 / 3; /* alto proporcional al ancho */
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
 }
 
+/* sector media queries para pantallas mas chicas */
+@media(max-width: 991px) {
+    .container--formulario--mapa {
+        flex-direction: column; /*manda el mapa abajo del fomr */
+        align-items: center;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    input, textarea, select {
+        padding: 10px 12px;
+    }
+
+    .container--mapa {
+        max-width: 100%; /* ocupa todo el ancho disponible */
+    }
+
+    .container--mapa iframe {
+        width: 90%; 
+        height: auto; 
+    }
+}
 
 /*Seccion Reseñas-------------------------------------------*/
 
