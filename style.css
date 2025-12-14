@@ -2,16 +2,27 @@
     margin: 0; 
 }
 
-
-
 header {
 
      display: flex;
      justify-content: space-between;
-     align-items: center;
      padding: 5px 3%;
      flex-wrap: wrap;
+     align-items: flex-end;
+
 }
+
+footer {
+
+     display: flex;
+     justify-content:center;
+     align-items:center;
+     font-family: "Roboto", sans-serif;
+     font-weight: 400;
+     font-style: normal;
+
+}
+
 
 /*Logo---------------------------------------------------------------------*/
 header img { /*selecciona el elemento hijo*/
@@ -19,18 +30,109 @@ header img { /*selecciona el elemento hijo*/
 }
 
 /*Botones e Iconos---------------------------------------------------------------------*/
-#icono-carrito-de-compras {
-     size: 10px;
+.fa-cart-shopping {
+     font-size: 29px; 
+     margin-bottom: 13px;
+
+}
+
+.fa-star {
+
      color: #C94A08;
 
 }
 
-.estilo--boton {
 
+/* Estilos del carrito de compra-------------------------------------------------------*/
+
+
+
+.carrito-wrapper {
+  position: relative;
+}
+
+/* dropdown */
+.carrito-dropdown {
+  position: absolute;
+  top: 45px;
+  right: 0;
+  width: 260px;
+  background-color: #ffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  padding: 20px;
+  display: none;
+  z-index: 999;
+}
+
+/* mostrar */
+.carrito-dropdown.activo {
+  display: block;
+}
+
+.carrito-dropdown .titulo {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.carrito-dropdown .item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.carrito-dropdown hr {
+  margin: 10px 0;
+}
+
+.carrito-dropdown .total {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.contador {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background-color: #dc3545; 
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 50px;
+  line-height: 1;
+  min-width: 18px;
+  text-align: center;
+}
+
+.contador:empty {     /*para cuando sea 0, deberia funcionar con js*/
+  display: none;
+}
+
+
+.boton-carrito {
+  width: 100%;
+  padding: 8px;
+  border-radius: 20px;
+  background-color: #C94A08;
+  border: none;
+  color: white;
+  cursor: pointer;
+  text-align: center;
+}
+
+.boton-carrito:hover {
+     background-color: #fc7126;
+}
+
+
+.estilo--boton {
      padding: 17px 25px;
      border-radius: 30px;
      margin-bottom: 20px;
-     background-color: #C94A08;
+     background-color: #C94A08; 
      border: none;
      color: #ffff;
      outline: none;
@@ -38,9 +140,31 @@ header img { /*selecciona el elemento hijo*/
      box-shadow: 0 0 20px rgba(59, 58, 57, 0.4);
 }
 
+
 .estilo--boton:hover {
      background-color: #fc7126;
 }
+
+
+.boton-eliminar-X {
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: #C94A08;
+  cursor: pointer;
+}
+
+.boton-eliminar-X:hover {
+  color: #fc7126;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
 
 /*Barra de navegacion----------------------------------------------------------*/
 ul {
@@ -54,15 +178,18 @@ nav ul {
      display: flex;
      flex-wrap: wrap; /*asi se va para abajo*/
      gap: 20px; /* ajusta el espacio de cada hijo del container */
+     align-items: end;
+}
+
+a:hover {
+     color: #fc7126;
+
 }
 
 #barra--navegacion {
      display: flex;
      justify-content: center;
 }
-
-
-
 
 /*Fuente y estilos de titulos----------------------------------------------------------------------*/
 .spicy-rice-regular {
@@ -195,12 +322,20 @@ video {
 
 /* Seccion Productos---------------------------*/
 
+#productos {
+
+     padding: 7px;
+
+}
+
+
 #productos .productos-titulo {
      text-align: center;
      font-family: "Spicy Rice", serif;
      font-weight: 400;
      font-style: normal;
      color: #C94A08
+
 }
 
 /*Container Productos--------------------------------------------------*/
@@ -335,6 +470,12 @@ input, textarea, select {
         width: 90%; 
         height: auto; 
     }
+}
+
+@media(max-width: 768px) { /* Para pantallas chicas, como celulares */
+  .carrito {
+    margin-top: 10px; /* Ajusta el margen inferior */
+  }
 }
 
 /*Seccion Reseñas-------------------------------------------*/

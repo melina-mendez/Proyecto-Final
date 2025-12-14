@@ -28,6 +28,8 @@
 <!--Hoja de Estilos CSS---------------------------------------------------------------------------------------------->
     <link rel="stylesheet" href="./style.css">
 
+
+
 </head>
 
 <body>
@@ -35,7 +37,7 @@
 <!--Logo de la pagina---------------------------------------------------------------------->
     <header>
         <img id="img-logo" src="./multimedia/imagenes/Logo V3.png" alt="Logo_vintage_vinilo" width="180">
-    </header>
+  
 
 <!--Barra de Navegacion---------------------------------------------------------------------->
         <nav id="barra--navegacion" class="spicy-rice-regular"> <!--una etiqueta puede tener un id y un class para css-->
@@ -55,12 +57,35 @@
                     <a href="#seccion--contacto--formulario">Contacto</a>
                 </li>
 
-                <li> <a href="#"><i id="icono-carrito-de-compras" class="fa-solid fa-cart-shopping"></i></a> </li>
+                <li>
+                    <a href="#resenias">Reseñas</a>
+                </li>
 
-            </ul>
+            </ul> 
         </nav>
+
+
+      <!--Seccion carrito-------------------------------------------------------------------->  
+
+        <div class="carrito-wrapper roboto-normal">
+            <a href="#" class="carrito" id="btn-carrito">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="contador">0</span>
+            </a>
+
+            <div class="carrito-dropdown " id="carrito-dropdown">
+                <p class="titulo">Carrito de compras</p>
+        
+                <div class="productos--carrito">    
+                    <!--aca deberia ir si sale todo bien los productos-->
+                </div>
+
+                <button class="boton-carrito">Realizar compra</button>
+
+        </div>
+    <!--Termina Seccion carrito-------------------------------------------------------------------->  
     </header>
-    
+   
     <main>
 
 
@@ -142,55 +167,8 @@
 
         <div class="contenedor--productos">
 
-        <article class="card-producto">
-            <img src="./multimedia/imagenes/img-vinilos/GULP-VINILO.png" alt="Gulp-Patricio Rey y sus Redonditos de Ricota" >
-            <p>Gulp (Remasterizado)</p>
-            <p>Patricio Rey y sus Redonditos de Ricota</p>
-            <h3>$65.000</h3>
-            <button>Agregar al carrito</button>
-        </article>
-
-        <article class="card-producto">
-            <img src="./multimedia/imagenes/img-vinilos/nino-bravo-la-casa-azul-en-libertad-10-vinilo.png" alt="La casa azul en libertad - Nino Bravo">
-            <p>En Libertad (Edición 10° Aniversario)</p>
-            <p>Nino Bravo y La Casa Azul</p>
-            <h3>$77.000</h3>
-            <button>Agregar al carrito</button>
-        </article>
-
-        <article class="card-producto">
-            <img src="./multimedia/imagenes/img-vinilos/Olivia-Rodrigo-Sour-Edicion-Limitada.png" alt="Sou - Olivia Rodrigo" >
-            <p>Guts (Edición Spilled)</p>
-            <p>Olivia Rodrigo</p>
-            <h3>$144.000</h3>
-            <button>Agregar al carrito</button>
-        </article>
-
-        <article class="card-producto">
-            <img src="./multimedia/imagenes/img-vinilos/seru-giran-argentino.png" alt="Rock argentino - Seru Giran">
-            <p>Rock Argentino</p>
-            <p>Serú Girán</p>
-            <h3>$39.990</h3>
-            <button>Agregar al carrito</button>
-        </article>
-
-        <article class="card-producto">
-            <img src="./multimedia/imagenes/img-vinilos/the-talking-heads-vinilo.png" alt="Stop Making Sense - The Talking Heads"> 
-            <p>Stop Making Sense</p>
-            <p>The Talking Heads</p>
-            <h3>$138.000</h3>
-            <button>Agregar al carrito</button>
-        </article>
-
-        <article class="card-producto">
-            <img src="./multimedia/imagenes/img-vinilos/Appettite_for_destruction_limited_edition_lp_red2.png" alt="Apettite for Destruction - Guns N' Roses"> 
-            <p>Apettite for Destruction (Red Limited Edition)</p>
-            <p>Guns N' Roses</p>
-            <h3>$140.000</h3>
-            <button>Agregar al carrito</button>
-        </article>
-
-    </div>
+        
+        </div>
         </section>
 
 <!--Seccion carrito?-->
@@ -240,7 +218,7 @@
                         </div>
                     </form>
                 </div>
-    <!--Mapa--------------------------------------------------------------------------------------------------------------------------->
+<!--Mapa--------------------------------------------------------------------------------------------------------------------------->
                 <div class="container--mapa">
                         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3274.266581519362!2d-56.19856490000001!3d-34.8495284!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a02b9439ffc68f%3A0xbfd4848c1c919e85!2sVintage%20Vinilos%20Uy!5e0!3m2!1ses!2sar!4v1761545372383!5m2!1ses!2sar" 
                         width="400" height="500" style="border:0;" allowfullscreen="" 
@@ -305,7 +283,7 @@
                     <i class="fa-sharp fa-solid fa-star"></i>
                     <i class="fa-sharp fa-solid fa-star"></i>
                 </p>
-                <p class="roboto-normal">El sonido y la calidad de los porductos no tienen palabras. Recomendadisimo.</p>
+                <p class="roboto-normal">El sonido y la calidad de los vinilos no tienen palabras. Recomendadisimo.</p>
             </div>
     </article>
         
@@ -317,18 +295,17 @@
     </main>
 
     <footer >
-        <p class="roboto-normal">
-            Vintage Vinilo Studio © Todos los derechos reservados
-            <br>
-            4325-2511
-            <br>
-            Domingo Arenas - Las Flores
-            <br>
-            CABA - Argentina
-        </p>
+        <p>Vintage Vinilo Studio © Todos los derechos reservados</p>    
+        <p>4325-2511</p>
+        <p>Domingo Arenas - Las Flores</p>       
+        <p>CABA - Argentina</p>   
+            
+        
       
     </footer>
-    
+
+<!--Mi hoja de Java Script--------------------------------------------------------->    
+
    <script src="./script.js"></script> 
 
 </body>
